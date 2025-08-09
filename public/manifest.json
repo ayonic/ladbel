@@ -1,0 +1,21 @@
+{
+  "name": "Ladbel Agro Commodities",
+  "short_name": "Ladbel Agro",
+  "description": "Export-ready Nigerian agricultural products with assured quality and reliable delivery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#166534",
+  "icons": [
+    {
+      "src": "/images/labdel.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/labdel.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
